@@ -2,7 +2,12 @@ I developed a mobile weather application using Flutter that provides real-time w
 
 Desarrollé una aplicación móvil de clima utilizando Flutter que ofrece información meteorológica en tiempo real. La aplicación incluye características como geolocalización para detectar la ubicación actual del usuario, búsqueda y guardado de múltiples ciudades, visualización detallada de condiciones climáticas (temperatura, humedad, viento, calidad del aire), fondos dinámicos que cambian según las condiciones del clima, soporte para unidades celsius/fahrenheit, Google maps api key implementado. Integré una arquitectura limpia con Riverpod para gestión de estado, integración con WeatherAPI.com para datos meteorológicos, e Isar como base de datos local para el almacenamiento persistente de ubicaciones favoritas. La interfaz de usuario es moderna y responsive, con animaciones fluidas y transiciones elegantes.
 
-![home](https://github.com/user-attachments/assets/416bb58c-6ee3-4acd-ac73-b9f063caf9fe)
-![agregar](https://github.com/user-attachments/assets/3dd1b643-93c1-4a14-b883-f38c26ed50f0)
-![eliminacion](https://github.com/user-attachments/assets/fab9b130-c6c5-48a2-a6f8-a1d0ed65e70f)
-![sunny](https://github.com/user-attachments/assets/3be4b961-6983-4cb5-a1c2-f5f3f49a52d8)
+
+https://github.com/user-attachments/assets/e82ebdab-0484-4304-9ddd-79d8151d705f
+
+https://github.com/user-attachments/assets/33f0a2ca-3efa-4c2b-bb6d-82dcd94a251b
+
+https://github.com/user-attachments/assets/806cef85-544d-4dda-bf5a-7cd08959a458
+
+https://github.com/user-attachments/assets/a5553081-1c46-402a-a506-531ac817c28a
+
